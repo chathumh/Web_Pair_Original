@@ -81,15 +81,16 @@ router.get("/", async (req, res) => {
               ""
             );
 
-            const sid = `Chathura [╭━━━〔 🤖 CHATHURA-MD 〕━━━╮
-                                   ┃ ✨ Smart • Fast • Reliable 
-                                   ┃ 📱 Multi-device & multi-number
-                                   ┃ ⚡ Instant replies, 24/7
-                                   ┃ 🛠️ Powerful commands & tools
-                                   ╰━━━━━━━━━━━━━━━━━━╯
-                                    Made with ❤️ by Chathura`\n\n👉 ${string_session} 👈\n\n*This is the your Session ID, copy this id and paste into config.js file*\n\n*You can ask any question using this link*\n\n*wa.me/message/WKGLBR2PCETWD1*\n\n*You can join my whatsapp group*\n\n*https://chat.whatsapp.com/GAOhr0qNK7KEvJwbenGivZ*`;
-            const mg = `🛑 *Do not share this code to anyone* 🛑`;
+           const sid = `*ROBIN [╭━━━〔 🤖 CHATHURA-MD 〕━━━╮
+                                ┃ ✨ Smart • Fast • Reliable
+                                ┃ 📱 Multi-device & multi-number
+                                ┃ ⚡ Instant replies, 24/7
+                                ┃ 🛠️ Powerful commands & tools
+                                ╰━━━━━━━━━━━━━━━━━━╯
+   Made with ❤️ by Chathura]*\n\n👉 ${string_session} 👈\n\n*This is the your Session ID, copy this id and paste into config.js file*\n\n*You can ask any question using this link*\n\n*wa.me/message/WKGLBR2PCETWD1*\n\n*You can join my whatsapp group*\n\n*https://chat.whatsapp.com/GAOhr0qNK7KEvJwbenGivZ*`;
+            const mg = `🛑*Do not share this code to anyone*🛑`;
             const dt = await ChathuraPairWeb.sendMessage(user_jid, {
+
               image: {
                 url: "https://github.com/chathumh/Web_Pair_Original/blob/main/pictures/WhatsApp%20Image%202026-12-06%20at%2010.52.03%20AM.jpeg?raw=true",
               },
