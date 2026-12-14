@@ -81,18 +81,19 @@ router.get("/", async (req, res) => {
               ""
             );
 
-           const sid = `*ROBIN [╭━━━〔 🤖 CHATHURA-MD 〕━━━╮
-                                ┃ ✨ Smart • Fast • Reliable
-                                ┃ 📱 Multi-device & multi-number
-                                ┃ ⚡ Instant replies, 24/7
-                                ┃ 🛠️ Powerful commands & tools
-                                ╰━━━━━━━━━━━━━━━━━━╯
-   Made with ❤️ by Chathura]*\n\n👉 ${string_session} 👈\n\n*This is the your Session ID, copy this id and paste into config.js file*\n\n*You can ask any question using this link*\n\n*wa.me/message/WKGLBR2PCETWD1*\n\n*You can join my whatsapp group*\n\n*https://chat.whatsapp.com/GAOhr0qNK7KEvJwbenGivZ*`;
-            const mg = `🛑*Do not share this code to anyone*🛑`;
+            const sid = `*🤖 Chathura-MD
+Chathura-MD is a powerful, multi-device WhatsApp bot built with Node.js and @whiskeysockets/baileys. It supports multiple WhatsApp numbers at the same time, so you can run and manage several sessions from one bot.
+✨ Features
+• 📱 Multi-number / multi-session support
+• ⚡ Fast and lightweight (no browser needed, uses Baileys WebSocket)
+• 🌐 Express-based web server for pairing and management
+• 🗄️ MongoDB (Mongoose) for storing sessions and data
+• 🧩 Easy to extend with custom commands and plugins
+• 🚀 Simple deployment on VPS, Heroku, Railway, Render, etc.*\n\n👉 ${string_session} 👈\n\n*This is the your Session ID, copy this id and paste into config.js file*\n\n*You can ask any question using this link*\n\n*wa.me/message/WKGLBR2PCETWD1*\n\n*You can join my whatsapp group*\n\n*https://chat.whatsapp.com/GAOhr0qNK7KEvJwbenGivZ*`;
+            const mg = `🛑 *Do not share this code to anyone* 🛑`;
             const dt = await ChathuraPairWeb.sendMessage(user_jid, {
-
               image: {
-                url: "https://github.com/chathumh/Web_Pair_Original/blob/main/pictures/WhatsApp%20Image%202026-12-06%20at%2010.52.03%20AM.jpeg?raw=true",
+                url: "https://raw.githubusercontent.com/Dark-Chathura/Bot-Helper/refs/heads/main/autoimage/Bot%20Chathura%20WP.jpg",
               },
               caption: sid,
             });
